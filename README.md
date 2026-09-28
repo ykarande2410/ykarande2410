@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Yash Karande<br>👨‍💻 BCA Final Year Student | Cybersecurity Enthusiast<br>🤖 Interested in Cybersecurity & Networking<br>💼 Internship Experience at Infotact Solutions<br>🧩  Critical Thinking & Innovation
+👋 Hi, I'm Yash Karande<br>👨‍💻 BCA Graduate | Cybersecurity Enthusiast<br>🤖 Interested in Cybersecurity & Networking<br>💼 Internship Experience at Infotact Solutions<br>🧩  Critical Thinking & Innovation
 
 
 ## 🌐 Socials:
